@@ -447,7 +447,7 @@
 
     <span class="tagline">Where to run onto a field this week</span>
     <h1>Triangle Pickup Soccer Hub</h1>
-    <div class="dates">November 17 – 23, 2026</div>
+    <div class="dates">Monday, November 24 through Sunday, November 30, 2026</div>
     <p class="intro">Free park pickup and paid drop-in soccer across the Triangle, organized by town. Every listing shows an exact cost — free or a real price, never "varies" — and whether you need to sign up ahead of time.</p>
     <div class="town-prompt">Where do you want to play?</div>
     <div class="town-grid" id="town-grid"></div>
@@ -511,11 +511,7 @@
         cost: "Free", desc: "These turf fields open up for free play whenever they're not booked by a league or class. The Town of Cary posts each day's open windows online rather than a fixed weekly time.",
         link: "https://www.carync.gov/recreation-enjoyment/facilities/multipurpose-fields/multi-purpose-free-play-schedule", linkLabel: "Today's open-play times →", preReg: false, varies: true }
     ], paid: [] },
-    { id: "apex", name: "Apex", free: [], paid: [
-      { name: "Apex Adult Soccer League (Fall season)", time: "Tue & Thu evenings, plus Sun afternoons", loc: "Apex town athletic fields",
-        cost: "$75 resident / $100 non-resident per season", desc: "Town of Apex 30-and-over coed league, 11v11, run through the fall season (late Aug–early Nov, so this week is mid-season). No team? Email the program supervisor to join the free-agent list at no cost until a captain picks you up.",
-        link: "https://www.apexnc.org/408/Adult-Soccer", linkLabel: "Apex Adult Soccer →", preReg: true, days: ["Tuesday", "Thursday", "Sunday"] }
-    ] },
+    { id: "apex", name: "Apex", free: [], paid: [] },
     { id: "durham", name: "Durham", free: [
       { name: "C.M. Herndon Park — soccer open play", time: "Varies day to day — check the live calendar before heading over", loc: "C.M. Herndon Park (artificial turf), Durham",
         cost: "Free", desc: "Durham Parks & Recreation's Community Open Play on the championship turf field, first-come first-served. Please cap your run to an hour if others are waiting.",
@@ -549,13 +545,8 @@
   // this template is rebuilt for a new week, so each day-head can show the
   // real date next to the weekday name (e.g. "Tuesday, Sept 29").
   const DAY_DATES = {
-    Monday: "Nov 17",
-    Tuesday: "Nov 18",
-    Wednesday: "Nov 19",
-    Thursday: "Nov 20",
-    Friday: "Nov 21",
-    Saturday: "Nov 22",
-    Sunday: "Nov 23"
+    Monday: "Nov 24", Tuesday: "Nov 25", Wednesday: "Nov 26",
+    Thursday: "Nov 27", Friday: "Nov 28", Saturday: "Nov 29", Sunday: "Nov 30"
   };
 
   function eventCard(ev, group) {
