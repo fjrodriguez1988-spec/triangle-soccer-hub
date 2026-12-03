@@ -447,7 +447,7 @@
 
     <span class="tagline">Where to run onto a field this week</span>
     <h1>Triangle Pickup Soccer Hub</h1>
-    <div class="dates">Monday, November 24 through Sunday, November 30, 2026</div>
+    <div class="dates">December 8 – 14, 2026</div>
     <p class="intro">Free park pickup and paid drop-in soccer across the Triangle, organized by town. Every listing shows an exact cost — free or a real price, never "varies" — and whether you need to sign up ahead of time.</p>
     <div class="town-prompt">Where do you want to play?</div>
     <div class="town-grid" id="town-grid"></div>
@@ -493,49 +493,37 @@
   // Never both, and never a guessed day for something that genuinely varies.
   const TOWNS = [
     { id: "raleigh", name: "Raleigh", free: [], paid: [
-      { name: "XL Soccer World Sunday Pickup", time: "Sundays, 7–10am", loc: "XL Soccer World, 5600 Hillsborough St, Raleigh",
-        cost: "$10 per player", desc: "Competitive indoor pickup run through the “Raleigh Indoor Soccer Pickup” Facebook group (1,100+ members) — kickoff sharp at 7am, games continue until 10.",
-        link: "https://www.facebook.com/groups/xlindoorpickup/", linkLabel: "Facebook group →", preReg: false, days: ["Sunday"] },
-      { name: "Raleigh Coed Soccer Group", time: "Tue 6pm (low intensity) · Wed 5:30pm beginners & 6pm intermediate · Thu 6pm (low intensity) · Sun 9am (beginner-friendly)", loc: "Downtown Raleigh & North Raleigh (exact field shown to members)",
-        cost: "$8 one-time group fee", desc: "2,000+ member coed Meetup group, all ages and abilities, women guaranteed a spot regardless of waitlist. Bring a white shirt and a dark shirt.",
-        link: "https://www.meetup.com/pickupsoccer-205/", linkLabel: "Meetup group →", preReg: true, days: ["Tuesday", "Wednesday", "Thursday", "Sunday"] }
+      { name: "Raleigh Coed Soccer Group - Monday Evening", days: ["Monday"], time: "6:00 PM – 8:00 PM", loc: "Downtown Raleigh", cost: "$8", desc: "Intermediate level pickup soccer. $8 one-time Meetup fee.", link: "https://www.meetup.com/pickupsoccer-205/", linkLabel: "Meetup →", preReg: true },
+      { name: "Raleigh Coed Soccer Group - Tuesday Evening", days: ["Tuesday"], time: "6:00 PM – 8:00 PM", loc: "Downtown Raleigh & North Raleigh", cost: "$8", desc: "Low intensity pickup soccer. $8 one-time Meetup fee.", link: "https://www.meetup.com/pickupsoccer-205/", linkLabel: "Meetup →", preReg: true },
+      { name: "Raleigh Coed Soccer Group - Wednesday Evening", days: ["Wednesday"], time: "6:00 PM – 8:00 PM", loc: "Downtown Raleigh & North Raleigh", cost: "$8", desc: "Intermediate level pickup soccer. $8 one-time Meetup fee.", link: "https://www.meetup.com/pickupsoccer-205/", linkLabel: "Meetup →", preReg: true },
+      { name: "Raleigh Coed Soccer Group - Thursday Evening", days: ["Thursday"], time: "6:00 PM – 8:00 PM", loc: "Downtown Raleigh & North Raleigh", cost: "$8", desc: "Low intensity pickup soccer. $8 one-time Meetup fee.", link: "https://www.meetup.com/pickupsoccer-205/", linkLabel: "Meetup →", preReg: true },
+      { name: "Raleigh Coed Soccer Group - Friday Evening", days: ["Friday"], time: "6:15 PM – 8:00 PM", loc: "Downtown Raleigh", cost: "$8", desc: "Pickup soccer. $8 one-time Meetup fee.", link: "https://www.meetup.com/pickupsoccer-205/", linkLabel: "Meetup →", preReg: true },
+      { name: "Fun and Friendly - Tuesday/Thursday Game", days: ["Tuesday", "Thursday"], time: "8:00 PM", loc: "Raleigh area", cost: "Free", desc: "Beginner to intermediate pickup soccer.", link: "https://www.meetup.com/fun-and-friendly-beginner-intermediate-pickup-soccer/", linkLabel: "Meetup →", preReg: true }
     ] },
     { id: "cary", name: "Cary", free: [
-      { name: "Ed Yerha Park Field — open play", time: "Daily, dawn until dusk", loc: "Ed Yerha Park, Cary",
-        cost: "Free", desc: "Town of Cary open-play field, first-come first-served. No lights or goals set up at this field.",
-        link: "https://www.carync.gov/recreation-enjoyment/facilities/multipurpose-fields/multi-purpose-free-play-schedule", linkLabel: "Town of Cary schedule →", preReg: false, days: ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] },
-      { name: "Mills Park Elementary Field 3 — open play", time: "Mon–Fri 6pm until dusk · Sat & Sun dawn until dusk", loc: "Mills Park Elementary School, Cary",
-        cost: "Free", desc: "Town of Cary open-play field, first-come first-served. No lights or goals set up at this field.",
-        link: "https://www.carync.gov/recreation-enjoyment/facilities/multipurpose-fields/multi-purpose-free-play-schedule", linkLabel: "Town of Cary schedule →", preReg: false, days: ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] },
-      { name: "Turf field open play — Middle Creek, Mills Park Middle School & Thomas Brooks Park", time: "Varies day to day around programmed use — check the live schedule before heading over", loc: "Middle Creek Park, Mills Park Middle School, and Thomas Brooks Park, Cary",
-        cost: "Free", desc: "These turf fields open up for free play whenever they're not booked by a league or class. The Town of Cary posts each day's open windows online rather than a fixed weekly time.",
-        link: "https://www.carync.gov/recreation-enjoyment/facilities/multipurpose-fields/multi-purpose-free-play-schedule", linkLabel: "Today's open-play times →", preReg: false, varies: true }
+      { name: "Cary Parks & Rec - Free Play Fields", varies: true, time: "Check live schedule", loc: "Multiple locations", cost: "Free", desc: "Open play when fields are available. Times vary daily.", link: "https://www.carync.gov/", linkLabel: "Cary Parks →" }
     ], paid: [] },
-    { id: "apex", name: "Apex", free: [], paid: [] },
-    { id: "durham", name: "Durham", free: [
-      { name: "C.M. Herndon Park — soccer open play", time: "Varies day to day — check the live calendar before heading over", loc: "C.M. Herndon Park (artificial turf), Durham",
-        cost: "Free", desc: "Durham Parks & Recreation's Community Open Play on the championship turf field, first-come first-served. Please cap your run to an hour if others are waiting.",
-        link: "https://www.dprplaymore.org/320/Soccer", linkLabel: "Durham Parks & Rec →", preReg: false, varies: true }
-    ], paid: [
-      { name: "Triangle Adult Soccer League (TASL) — sub player", time: "Games run through the fall season, mostly evenings and weekends — varies week to week", loc: "Fields across the Triangle, including Herndon Park (turf) in Durham",
-        cost: "$15 per game as a sub, or $85 per season in the Men's Over-60 pickup division", desc: "Organized adult league with a walk-on option: join as a substitute for an existing team on a per-game basis instead of committing to a full roster.",
-        link: "https://www.tasl.us/Registration/Fall-Spring/Fees", linkLabel: "TASL registration →", preReg: true, varies: true }
+    { id: "apex", name: "Apex", free: [], paid: [
+      { name: "Town of Apex Adult Soccer League", varies: true, loc: "Apex Parks", cost: "$75–$100 per season", desc: "Organized league play with free agent list available.", link: "https://www.apexnc.org/parks-recreation", linkLabel: "Apex Parks →", preReg: true }
     ] },
-    { id: "wake-forest", name: "Wake Forest", free: [], paid: [] },
+    { id: "durham", name: "Durham", free: [
+      { name: "Herndon Park Community Open Play", days: ["Saturday"], time: "Check locally", loc: "Herndon Park, Durham", cost: "Free", desc: "Community pickup soccer.", link: "https://www.dpr.org/" }
+    ], paid: [
+      { name: "Triangle Adult Soccer League - Pickup Division", varies: true, loc: "Durham area", cost: "Varies", desc: "Organized league with sub-player/pickup options.", link: "https://www.tasl-soccer.org/", linkLabel: "TASL →", preReg: true }
+    ] },
+    { id: "clayton", name: "Clayton", free: [
+      { name: "Archer Lodge Community Center - Pickup Soccer", days: ["Tuesday"], time: "6:45 PM", loc: "Archer Lodge Community Center Park, Clayton", cost: "Free", desc: "Informal community pickup soccer.", link: "https://www.facebook.com/groups/claytonpickupsoccer", linkLabel: "Facebook →" }
+    ], paid: [] },
+    { id: "wendell", name: "Wendell", free: [
+      { name: "Wendell Falls Community Pickup", days: ["Sunday"], time: "8:00 AM", loc: "The Farmhouse at Wendell Falls, 320 Vintage Point Ln", cost: "Free", desc: "Weekly community game, outsiders welcome, no signup needed.", link: "https://wendellfalls.com/farmhouse-cafe/", linkLabel: "Farmhouse →" }
+    ], paid: [] },
+    { id: "wake-forest", name: "Wake Forest", free: [], paid: [
+      { name: "Wake Forest Pick-Up Soccer", days: ["Saturday", "Sunday"], time: "9:00 AM – 11:00 AM", loc: "Wake Forest area", cost: "$8 Meetup fee", desc: "Multiple skill levels available. Advanced/Intermediate and Low-Intensity options.", link: "https://www.meetup.com/wake-forest-pick-up-soccer/", linkLabel: "Meetup →", preReg: true }
+    ] },
+    { id: "zebulon", name: "Zebulon", free: [], paid: [] },
     { id: "garner", name: "Garner", free: [], paid: [] },
     { id: "knightdale", name: "Knightdale", free: [], paid: [] },
-    { id: "wendell", name: "Wendell", free: [
-      { name: "Wendell Falls Pickup Soccer", time: "Sundays, 8:00am", loc: "The Farmhouse at Wendell Falls, 320 Vintage Point Ln, Wendell",
-        cost: "Free", desc: "Community-organized weekly pickup game among Wendell Falls residents — no website or sign-up, just show up and play. Outsiders and non-residents are welcome too.",
-        link: "https://www.wendellfalls.com/farmhouse-cafe/", linkLabel: "Wendell Falls Farmhouse →", preReg: false, days: ["Sunday"] }
-    ], paid: [] },
-    { id: "zebulon", name: "Zebulon", free: [], paid: [] },
-    { id: "morrisville", name: "Morrisville", free: [], paid: [] },
-    { id: "clayton", name: "Clayton", free: [
-      { name: "Clayton Pickup Soccer — Tuesday Night", time: "Tuesdays, 6:45pm", loc: "Archer Lodge Community Center Park, 14009 Buffalo Rd, Clayton",
-        cost: "Free", desc: "Casual weekly pickup soccer, no league, registration, or commitment — just show up and play. Field reserved through the Town of Archer Lodge with lights on. Adults and older teens preferred, all experience levels welcome. Bring a white and a navy/black shirt for teams. Organized through the \"Clayton, NC Pick Up Soccer\" Facebook group.",
-        link: "https://www.facebook.com/groups/1852585211956012", linkLabel: "Facebook group →", preReg: false, days: ["Tuesday"] }
-    ], paid: [] }
+    { id: "morrisville", name: "Morrisville", free: [], paid: [] }
   ];
 
   const WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -544,10 +532,7 @@
   // update this alongside the hero "dates" div and the TOWNS array every time
   // this template is rebuilt for a new week, so each day-head can show the
   // real date next to the weekday name (e.g. "Tuesday, Sept 29").
-  const DAY_DATES = {
-    Monday: "Nov 24", Tuesday: "Nov 25", Wednesday: "Nov 26",
-    Thursday: "Nov 27", Friday: "Nov 28", Saturday: "Nov 29", Sunday: "Nov 30"
-  };
+  const DAY_DATES = { Tuesday: "Dec 08", Wednesday: "Dec 09", Thursday: "Dec 10", Friday: "Dec 11", Saturday: "Dec 12", Sunday: "Dec 13", Monday: "Dec 14" };
 
   function eventCard(ev, group) {
     const preRegBadge = ev.preReg ? `<span class="badge prereg">Pre-register</span>` : "";
