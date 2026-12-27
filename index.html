@@ -447,7 +447,7 @@
 
     <span class="tagline">Where to run onto a field this week</span>
     <h1>Triangle Pickup Soccer Hub</h1>
-    <div class="dates">December 21 – 27, 2026</div>
+    <div class="dates">December 28, 2026 – January 3, 2027</div>
     <p class="intro">Free park pickup and paid drop-in soccer across the Triangle, organized by town. Every listing shows an exact cost — free or a real price, never "varies" — and whether you need to sign up ahead of time.</p>
     <div class="town-prompt">Where do you want to play?</div>
     <div class="town-grid" id="town-grid"></div>
@@ -494,11 +494,11 @@
   const TOWNS = [
     { id: "raleigh", name: "Raleigh", free: [], paid: [
       { name: "XL Soccer World Sunday Pickup", time: "Sundays, 7–10am (kickoff 7am sharp)", loc: "XL Soccer World, 5600 Hillsborough St, Raleigh",
-        cost: "$10 per player", desc: "Competitive indoor pickup run through the “Raleigh Indoor Soccer Pickup” Facebook group (1,100+ members) — kickoff sharp at 7am, games continue until 10. Holiday week, so confirm the Dec 27 game in the group first.",
+        cost: "$10 per player", desc: "Competitive indoor pickup run through the “Raleigh Indoor Soccer Pickup” Facebook group (1,100+ members) — kickoff sharp at 7am, games continue until 10. Holiday week, so confirm the Jan 3 game in the group first.",
         link: "https://www.facebook.com/groups/xlindoorpickup/", linkLabel: "Facebook group →", preReg: false, days: ["Sunday"] },
-      { name: "Raleigh Coed Soccer Group", time: "Mon Dec 21, 6pm (intermediate, Downtown) · Wed Dec 23, 6pm (intermediate and beginners) · Sun Dec 27, 9am (beginner friendly, low intensity)", loc: "Downtown Raleigh & North Raleigh (exact field shown to members)",
-        cost: "$8 one-time group fee", desc: "2,100+ member coed Meetup group, all ages and abilities, women always get to play regardless of waiting lists. Bring a solid white shirt and a dark shirt (no greys or pastels). Holiday week: only these games were posted at publish time (the Sunday game is a weekly series, confirm it runs on the 27th), so check the Meetup page for any added days.",
-        link: "https://www.meetup.com/pickupsoccer-205/", linkLabel: "Meetup group →", preReg: true, days: ["Monday", "Wednesday", "Sunday"] }
+      { name: "Raleigh Coed Soccer Group", time: "Mon Dec 28, 6pm (intermediate, Downtown) · Tue Dec 29, 6pm (low intensity) · Wed Dec 30, 6pm (intermediate and beginners) · Thu Dec 31, 6pm (low intensity) · Fri Jan 1, 11am New Year Day special (all levels) and 6:15pm (Downtown) · Sat Jan 2, 9am (intermediate) and 11am (beginners) · Sun Jan 3, 9am (beginner friendly, low intensity)", loc: "Downtown Raleigh & North Raleigh (exact field shown to members)",
+        cost: "$8 one-time group fee", desc: "2,100+ member coed Meetup group, all ages and abilities, women always get to play regardless of waiting lists. Bring a solid white shirt and a dark shirt (no greys or pastels). Holiday week, so double check the Meetup page for any last minute cancellations.",
+        link: "https://www.meetup.com/pickupsoccer-205/events/", linkLabel: "Meetup group →", preReg: true, days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] }
     ] },
     { id: "cary", name: "Cary", free: [
       { name: "Ed Yerha Park Field — open play", time: "Daily, dawn until dusk", loc: "Ed Yerha Park, Cary",
@@ -536,7 +536,7 @@
   // update this alongside the hero "dates" div and the TOWNS array every time
   // this template is rebuilt for a new week, so each day-head can show the
   // real date next to the weekday name (e.g. "Tuesday, Sept 29").
-  const DAY_DATES = { Monday: "Dec 21", Tuesday: "Dec 22", Wednesday: "Dec 23", Thursday: "Dec 24", Friday: "Dec 25", Saturday: "Dec 26", Sunday: "Dec 27" };
+  const DAY_DATES = { Monday: "Dec 28", Tuesday: "Dec 29", Wednesday: "Dec 30", Thursday: "Dec 31", Friday: "Jan 1", Saturday: "Jan 2", Sunday: "Jan 3" };
 
   function eventCard(ev, group) {
     const preRegBadge = ev.preReg ? `<span class="badge prereg">Pre-register</span>` : "";
